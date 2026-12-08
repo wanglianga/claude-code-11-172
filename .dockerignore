@@ -1,0 +1,8 @@
+node_modules/
+tests/screenshots/
+tests/report.json
+.git/
+.gitignore
+Dockerfile
+docker-compose.yml
+*.log
